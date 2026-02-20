@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuscleEvolutionApi", "MuscleEvolutionApi.csproj", "{D0D1D39C-A356-4146-899B-8E90D1490D2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0D1D39C-A356-4146-899B-8E90D1490D2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0D1D39C-A356-4146-899B-8E90D1490D2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0D1D39C-A356-4146-899B-8E90D1490D2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0D1D39C-A356-4146-899B-8E90D1490D2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F86732D6-70F3-41E5-936B-DB5F24D71E6B}
+	EndGlobalSection
+EndGlobal
